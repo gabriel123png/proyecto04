@@ -1,0 +1,64 @@
+*{
+    background-color: rgb(0, 0, 0);
+    padding: 10px;
+    color: blue;
+}
+.texto1{
+    color: rgb(139, 0, 0);
+}
+#texto2{
+    color: rgb(184, 5, 5);
+    
+}
+.texto3{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+}
+.texto4{
+    font-weight: bold;
+    text-align: center;
+    font: bold;
+}
+.texto5{
+    letter-spacing: 2px;
+}
+.texto6{
+    word-spacing: 8px;
+}
+h1{
+    text-align: center;
+    border: 2px rgb(255, 0, 0) ridge;
+    background-color: rgba(138, 98, 238, 0.459);
+    border-radius: 8px;
+    padding: 8px;
+}
+h2{
+    border-style: solid;
+    border-color: rgb(144, 0, 255);
+    border-width: 2px; 
+    color: rgb(238, 9, 9);
+}
+.fondo{
+    background-color: rgba(98, 199, 25, 0.297);
+    background-image: url(https://r1.community.samsung.com/t5/image/serverpage/image-id/5913924iA6801E11932992A0/image-size/large?v=v2&px=999);
+    opacity: 2;
+    height: 200px;
+    background-size: 670px,100px;
+}
+.pfondo{
+    color: rgb(255, 255, 255);
+    text-align: center;
+    background-image: url(https://r1.community.samsung.com/t5/image/serverpage/image-id/5913924iA6801E11932992A0/image-size/large?v=v2&px=999);
+}
+.contenedor{
+    border: 1px solid blue;
+
+}
+.parrafo{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 8px;
+}
+.parrafo2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+}

@@ -1,0 +1,77 @@
+body{
+    background-color: black;
+}
+.margen{
+    background-color: darkslategrey;
+    margin: 12px 8px 15px 20px;
+    border: 12px 8px 15px 8px solid rgb(102, 255, 0);
+    width: 20%;
+    height: 20%;
+    padding: 8px;
+}
+.margen01{
+    background-color: rgb(11, 11, 222);
+    height: 50px;
+    width: 40px;
+    box-sizing: border-box;
+    overflow: visible ;
+    outline: 1px solid rgb(251, 251, 251);
+}
+.text{
+    color: rgb(255, 255, 255);
+}
+.titulo{
+    /*font-size: 36px;*/
+  font-family: "Honk", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "MORF" 15,
+    "SHLN" 50;
+    text-shadow: 1px 1px 2px rgb(98, 255, 0),
+    0 0 10px rgb(210, 252, 1),
+    0 0 20px rgb(255, 0, 0);
+}
+a:link{
+    color: rgb(225, 225, 225);
+}
+a:visited{
+    color: rgb(0, 47, 236);
+}
+a:hover{
+    color: rgb(108, 3, 3);
+}
+a:active{
+    color: rgb(14, 128, 21);
+}
+ul{
+    color: rgb(255, 255, 255);
+    width: 50px;
+    background-color: blue;
+    padding-left: 0;
+}
+table{
+    background-color: rgb(30, 136, 228);
+    width: 100%;
+    border-collapse: collapse;
+}
+th,td{
+    border: 1px solid beige;
+    padding: 8px;
+}
+th{
+    color: aliceblue;
+    background-color: rgb(11, 11, 208);
+}
+tr:hover{
+    background-color: rgb(38, 38, 221);
+    cursor: pointer;
+}
+tr:nth-child(even){
+    background-color: rgb(8, 243, 243);
+}
+tr:hover{
+    background-color: rgb(221, 221, 225);
+    cursor: pointer;
+}
